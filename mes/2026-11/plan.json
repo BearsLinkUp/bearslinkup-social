@@ -1,0 +1,176 @@
+{
+  "piezas": [
+    {
+      "fecha": "2026-11-16T12:00:00-04:00",
+      "tipo": "carrusel",
+      "idioma": "en",
+      "titular": "The shop called. <em>Not the agency.</em>",
+      "foto": "A small fabrication shop owner standing at a cluttered metal desk near the shop floor in Puerto Rico, holding a phone, steel stock and clamps visible behind him, no torch in frame.",
+      "slides": [
+        {
+          "texto": "You post the job.<br>Three agencies answer.<br><em>Zero welders.</em>"
+        },
+        {
+          "texto": "Everyone forwards a list. <em>Nobody</em> shows you the work."
+        },
+        {
+          "lista": [
+            "Process",
+            "Position",
+            "Shop record"
+          ],
+          "texto": "Right there on the profile."
+        },
+        {
+          "cierre": "Create your account. <em>Free.</em>"
+        }
+      ],
+      "copy": "The job post goes out Monday.\n\nBy Wednesday you have three agencies in your inbox and not one weld to look at.\n\nOn Bears LinkUp the profile shows process, position and shop history before anyone sends a resume your way. You see the record first.\n\nFree to sign up. Link in bio.",
+      "hashtags": "#BearsLinkUp #welding #fabrication #hiring #skilledtrades #PuertoRico #shopfloor",
+      "linea": "Talleres y fabricadores · Crea tu cuenta gratis",
+      "linea_cierre": "bearslinkup.com · Link in bio",
+      "id": "01"
+    },
+    {
+      "fecha": "2026-11-18T19:00:00-04:00",
+      "tipo": "reel",
+      "idioma": "es",
+      "titular": "El inspector <em>también</em> necesita perfil.",
+      "clips": [
+        {
+          "escena": "A welding inspector in a small fabrication shop in Puerto Rico holding a weld gauge up to a finished steel joint on a workbench, clipboard tucked under one arm, no torch, long sleeves, safety glasses.",
+          "movimiento": "Realistic documentary footage continuing this exact photo. The inspector slides the gauge slowly along the weld bead, checking the reading, then nods slightly. Static camera, slow push-in. Quiet shop ambience.",
+          "sub": "El inspector mide."
+        },
+        {
+          "id": "stock_smaw_overhead_01",
+          "inicio": 4,
+          "sub": "El soldador corre."
+        },
+        {
+          "escena": "Close-up of a clipboard with an inspection checklist resting on a steel bench, a pen placed on top, out-of-focus shop tools in the background, no readable text visible, soft natural light.",
+          "movimiento": "Realistic documentary footage continuing this exact photo. Very slow push-in on the clipboard, a gloved hand enters frame and taps the page once. Nothing else moves. Quiet ambience.",
+          "sub": "Los dos <em>necesitan tablero.</em>"
+        }
+      ],
+      "cierre": "Un perfil. <em>Todo el oficio.</em>",
+      "copy": "El soldador sube su récord. El inspector sube el suyo.\n\nEn Bears LinkUp cada rol tiene su perfil: procesos, certificaciones, historial de trabajo. No es solo para quien empuña la antorcha.\n\nCrea tu cuenta. Gratis. Link en la bio.",
+      "hashtags": "#BearsLinkUp #inspector #soldadura #CWI #PuertoRico #fabricacion #oficio",
+      "linea": "Inspectores · Crea tu cuenta gratis",
+      "id": "02"
+    },
+    {
+      "fecha": "2026-11-20T12:00:00-04:00",
+      "tipo": "imagen",
+      "idioma": "en",
+      "titular": "A staffing agency with <em>one tab open.</em>",
+      "foto": "A staffing recruiter sitting at a small desk in an office above a shop floor, laptop open, looking focused, no torch or shop equipment on the desk, industrial window light.",
+      "copy": "No more juggling five spreadsheets and a group chat.\n\nOne board for welders, inspectors and fabricators, with process, position and shop history already on the profile.\n\nFree to sign up. Link in bio.",
+      "hashtags": "#BearsLinkUp #staffing #welding #recruiting #skilledtrades #fabrication #hiring",
+      "linea": "Staffing · Crea tu cuenta gratis",
+      "id": "03"
+    },
+    {
+      "fecha": "2026-11-23T12:00:00-04:00",
+      "tipo": "carrusel",
+      "idioma": "es",
+      "titular": "El overhead <em>no perdona</em> a nadie.",
+      "foto": "A welder in a small Puerto Rico fabrication shop welding an overhead pipe joint, helmet down, face not visible, leather sleeves, sparks falling safely away from the body.",
+      "slides": [
+        {
+          "texto": "Vertical, horizontal, overhead. <br><em>Cada posición</em> se gana."
+        },
+        {
+          "texto": "El que contrata no pregunta si sabes. Pregunta <em>qué corres.</em>"
+        },
+        {
+          "lista": [
+            "1G/1F",
+            "3G/3F",
+            "4G/4F"
+          ],
+          "texto": "Marcadas en tu perfil."
+        },
+        {
+          "cierre": "Sube tu récord. <em>Gratis.</em>"
+        }
+      ],
+      "copy": "El overhead te hace sudar distinto.\n\nY cuando terminas, esa posición no queda en ningún lado más que en tu memoria y en la del capataz que ya se fue de turno.\n\nEn Bears LinkUp marcas qué posiciones corres y en qué procesos. El que contrata lo ve antes de llamarte.\n\nCrea tu perfil. Gratis. Link en la bio.",
+      "hashtags": "#BearsLinkUp #soldadura #soldador #overhead #PuertoRico #fabricacion #oficio",
+      "linea": "Soldadores · Crea tu perfil gratis",
+      "linea_cierre": "bearslinkup.com · Link en la bio",
+      "id": "04"
+    },
+    {
+      "fecha": "2026-11-25T19:00:00-04:00",
+      "tipo": "reel",
+      "idioma": "en",
+      "titular": "Built here. <em>Posted everywhere.</em>",
+      "clips": [
+        {
+          "id": "stock_mig_flatplate_02",
+          "inicio": 3,
+          "sub": "Built in one shop."
+        },
+        {
+          "escena": "A finished steel gate standing in the yard of a small fabrication shop in Puerto Rico, afternoon light, weld seams visible but no glow or arc, nobody in frame.",
+          "movimiento": "Realistic documentary footage continuing this exact photo. Slow static push-in on the gate, dust drifting faintly in the light. Nothing else moves. Quiet yard ambience.",
+          "sub": "Finished once."
+        },
+        {
+          "escena": "Close-up of a phone screen being held by a hand near a workbench showing the Bears LinkUp registration screen, no torch or shop gear touching the phone.",
+          "movimiento": "Realistic documentary footage continuing this exact photo. The thumb scrolls once slowly. Camera static. Quiet ambience.",
+          "sub": "Seen by every shop looking."
+        }
+      ],
+      "cierre": "Your work, <em>on record.</em>",
+      "copy": "You build it once. It should be seen more than once.\n\nBears LinkUp puts your finished work on a profile that follows you from job to job, shop to shop.\n\nFree to sign up. Link in bio.",
+      "hashtags": "#BearsLinkUp #welding #fabrication #metalwork #skilledtrades #PuertoRico #weldlife",
+      "linea": "Fabricadores · Crea tu cuenta gratis",
+      "id": "05"
+    },
+    {
+      "fecha": "2026-11-27T12:00:00-04:00",
+      "tipo": "imagen",
+      "idioma": "es",
+      "titular": "Tu taller <em>también</em> tiene perfil.",
+      "foto": "A small fabrication shop exterior in Puerto Rico, metal gate half open, steel stock stacked near the entrance, nobody in frame, late afternoon light.",
+      "copy": "No eres solo un número de teléfono que alguien guardó.\n\nEn Bears LinkUp tu taller tiene su propio perfil: lo que fabricas, a quién buscas, dónde estás.\n\nCrea tu cuenta. Gratis. Link en la bio.",
+      "hashtags": "#BearsLinkUp #taller #fabricacion #soldadura #PuertoRico #negocio #oficio",
+      "linea": "Talleres y fabricadores · Crea tu cuenta gratis",
+      "id": "06"
+    },
+    {
+      "fecha": "2026-11-30T12:00:00-04:00",
+      "tipo": "carrusel",
+      "idioma": "en",
+      "titular": "Four roles. <em>One board.</em>",
+      "foto": "A small Puerto Rico fabrication shop at closing time, tools racked, lights dimmed, a steel-toe boot print visible in the dust near the door, nobody in frame.",
+      "slides": [
+        {
+          "texto": "Welders run the bead.<br>Inspectors check it.<br><em>Someone staffs it.</em>"
+        },
+        {
+          "texto": "Four roles, four needs. <em>One place</em> where they meet."
+        },
+        {
+          "lista": [
+            "Welder",
+            "Inspector",
+            "Shop"
+          ],
+          "texto": "Staffing included."
+        },
+        {
+          "cierre": "Create your account. <em>Free.</em>"
+        }
+      ],
+      "copy": "The weld, the check, the shop, the placement.\n\nFour different jobs that usually live in four different group chats and three different spreadsheets.\n\nBears LinkUp puts all four on one board, each with a profile built for what that role actually needs to show.\n\nFree to sign up. Link in bio.",
+      "hashtags": "#BearsLinkUp #welding #fabrication #inspection #staffing #skilledtrades #PuertoRico",
+      "linea": "Todos los roles · Crea tu cuenta gratis",
+      "linea_cierre": "bearslinkup.com · Link in bio",
+      "id": "07"
+    }
+  ],
+  "mes": "2026-11"
+}
