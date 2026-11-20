@@ -1,0 +1,438 @@
+{
+  "mes": "2026-12",
+  "piezas": [
+    {
+      "id": "01",
+      "fecha": "2026-12-02T19:00:00-04:00",
+      "tipo": "reel",
+      "idioma": "es",
+      "copy": "Sabes cuándo corriste bien. Lo sientes en la mano antes de levantar la careta.\n\nEl problema es que eso se queda contigo. El que contrata no estuvo ahí para verlo.\n\nEn Bears LinkUp tu perfil lleva procesos, posiciones y certificaciones para que lo vean antes de llamarte.\n\nCrea tu perfil. Gratis. Link en la bio.",
+      "hashtags": "#BearsLinkUp #soldadura #soldador #PuertoRico #taller #oficio #fabricacion",
+      "primer_comentario": "",
+      "qa": {
+        "clips": [
+          {
+            "ok": false,
+            "problemas": [
+              "The electrode holder looks like a TIG torch, not a stick electrode holder.",
+              "The weld bead is on the surface of the plate, not at a joint."
+            ],
+            "sinQA": false
+          },
+          {
+            "ok": false,
+            "problemas": [
+              "The image shows a weld glow, which was explicitly requested not to be present.",
+              "The image does not show what was requested. The request was for a finished weld bead with slag partially chipped off, but the image shows a glowing, presumably still hot, weld with slag being actively chipped."
+            ],
+            "sinQA": false
+          },
+          {
+            "ok": true,
+            "problemas": [],
+            "sinQA": false
+          }
+        ]
+      },
+      "musica": 6,
+      "archivos": [
+        "01.mp4"
+      ],
+      "portada": "01-portada.jpg",
+      "revisar": true,
+      "listo": true
+    },
+    {
+      "id": "02",
+      "fecha": "2026-12-04T12:00:00-04:00",
+      "tipo": "imagen",
+      "idioma": "en",
+      "copy": "Reports stack up. Shops change. The clipboard doesn't travel with you.\n\nOn Bears LinkUp your profile carries your certifications and the kind of work you've inspected, in front of the shops looking for that.\n\nFree to sign up. Link in bio.",
+      "hashtags": "#BearsLinkUp #weldinginspector #CWI #PuertoRico #fabrication #qualitycontrol #skilledtrades",
+      "primer_comentario": "",
+      "qa": {
+        "foto": {
+          "ok": false,
+          "nota": 7,
+          "problemas": [
+            "A human face is visible while an arc, spark, weld glow or lit torch is visible, or while a torch/electrode holder is in the hands.",
+            "Clearly readable letters, words, numbers, logos or watermarks anywhere (tiny illegible marks are fine)."
+          ],
+          "sinQA": false,
+          "url": "https://v3b.fal.media/files/b/0ab34209/btH8LjbxZfkp3aLAOnQOy_64b59ecb5917430981ec6be3b8fed036.jpg"
+        }
+      },
+      "archivos": [
+        "02.jpg"
+      ],
+      "revisar": true,
+      "listo": true
+    },
+    {
+      "id": "03",
+      "fecha": "2026-12-07T12:00:00-04:00",
+      "tipo": "carrusel",
+      "idioma": "es",
+      "copy": "Las fiestas paran el taller. No paran las órdenes que entran para enero.\n\nEl que ya tiene perfil con sus procesos y su disponibilidad es al que llaman primero cuando se reactiva todo.\n\nEn Bears LinkUp puedes crear tu perfil ahora y dejarlo listo mientras el taller está cerrado.\n\nCrea tu perfil. Gratis. Link en la bio.",
+      "hashtags": "#BearsLinkUp #soldadura #soldador #PuertoRico #taller #fabricacion #oficio",
+      "primer_comentario": "",
+      "qa": {
+        "foto": {
+          "ok": false,
+          "nota": 8,
+          "problemas": [
+            "Clearly readable letters, words, numbers, logos or watermarks anywhere (tiny illegible marks are fine)."
+          ],
+          "sinQA": false,
+          "url": "https://v3b.fal.media/files/b/0ab34214/AINEPtyMH97KsyCW0DF7O_3714b77e26e34092a8f5f09ff41aa04b.jpg"
+        }
+      },
+      "archivos": [
+        "03-1.jpg",
+        "03-2.jpg",
+        "03-3.jpg",
+        "03-4.jpg",
+        "03-5.jpg"
+      ],
+      "revisar": true,
+      "listo": true
+    },
+    {
+      "id": "04",
+      "fecha": "2026-12-09T19:00:00-04:00",
+      "tipo": "reel",
+      "idioma": "en",
+      "copy": "One opening. Ten calls to make. Half of them don't pick up.\n\nOn Bears LinkUp you post the role once and it reaches every welder, fabricator and inspector with a live profile.\n\nFree to sign up. Link in bio.",
+      "hashtags": "#BearsLinkUp #staffing #welding #recruiting #skilledtrades #PuertoRico #hiring",
+      "primer_comentario": "",
+      "qa": {
+        "clips": [
+          {
+            "ok": false,
+            "problemas": [
+              "The image does not show what was requested.",
+              "Clearly readable letters, words, numbers, logos or watermarks anywhere (tiny illegible marks are fine)."
+            ],
+            "sinQA": false
+          },
+          {
+            "ok": false,
+            "problemas": [
+              "The image does not show what was requested. This is not a TIG weld, it appears to be stick welding (SMAW) or possibly flux-cored arc welding (FCAW) due to the amount of smoke and slag-like material.",
+              "A human face is visible while an arc, spark, weld glow or lit torch is visible, or while a torch/electrode holder is in the hands. Although the helmet is down, the face is visible through the lens.",
+              "Clearly readable letters, words, numbers, logos or watermarks anywhere (tiny illegible marks are fine). There is a watermark in the bottom right corner of the full image and the bottom right crop."
+            ],
+            "sinQA": false
+          },
+          {
+            "ok": false,
+            "problemas": [
+              "The image does not show what was requested.",
+              "A human face is visible while an arc, spark, weld glow or lit torch is visible, or while a torch/electrode holder is in the hands."
+            ],
+            "sinQA": false
+          }
+        ]
+      },
+      "musica": 9,
+      "archivos": [
+        "04.mp4"
+      ],
+      "portada": "04-portada.jpg",
+      "revisar": true,
+      "listo": true
+    },
+    {
+      "id": "05",
+      "fecha": "2026-12-11T12:00:00-04:00",
+      "tipo": "imagen",
+      "idioma": "es",
+      "copy": "Cierras cuentas, cierras el taller, y en enero necesitas gente otra vez.\n\nEn Bears LinkUp publicas la posición y la ven soldadores y fabricadores con perfil activo, listos para cuando abras.\n\nCrea tu cuenta. Gratis. Link en la bio.",
+      "hashtags": "#BearsLinkUp #taller #fabricacion #PuertoRico #soldadura #negocios #oficio",
+      "primer_comentario": "",
+      "qa": {
+        "foto": {
+          "ok": true,
+          "nota": 9,
+          "problemas": [],
+          "sinQA": false,
+          "url": "https://v3b.fal.media/files/b/0ab34263/0K7ZS5lcAHbnI2Me2lgqs_53d7954806cf4ecca6489127d9bf5436.jpg"
+        }
+      },
+      "archivos": [
+        "05.jpg"
+      ],
+      "revisar": false,
+      "listo": true
+    },
+    {
+      "id": "06",
+      "fecha": "2026-12-14T12:00:00-04:00",
+      "tipo": "carrusel",
+      "idioma": "en",
+      "copy": "Ten years at one shop means nothing to the next one if it's only in someone's memory.\n\nOn Bears LinkUp your process, your positions and your shop time stay in one profile that moves with you.\n\nFree to sign up. Link in bio.",
+      "hashtags": "#BearsLinkUp #welding #welder #fabrication #skilledtrades #PuertoRico #weldlife",
+      "primer_comentario": "",
+      "qa": {
+        "foto": {
+          "ok": false,
+          "nota": 6,
+          "problemas": [
+            "A human face is visible while an arc, spark, weld glow or lit torch is visible, or while a torch/electrode holder is in the hands.",
+            "The image does not show what was requested."
+          ],
+          "sinQA": false,
+          "url": "https://v3b.fal.media/files/b/0ab3426b/nIICB7y7zyrc1TCRGj98s_97f3747c6fb14ec39054ac281545ac00.jpg"
+        }
+      },
+      "archivos": [
+        "06-1.jpg",
+        "06-2.jpg",
+        "06-3.jpg",
+        "06-4.jpg",
+        "06-5.jpg"
+      ],
+      "revisar": true,
+      "listo": true
+    },
+    {
+      "id": "07",
+      "fecha": "2026-12-16T19:00:00-04:00",
+      "tipo": "reel",
+      "idioma": "es",
+      "copy": "Pasaste la prueba vertical del taller. Esa tarde, ese coupon, esa careta abajo.\n\nSi no queda en ningún sitio, el próximo taller te va a probar otra vez desde cero.\n\nEn Bears LinkUp marcas lo que corres y en qué posición, y eso viaja contigo de taller en taller.\n\nCrea tu perfil. Gratis. Link en la bio.",
+      "hashtags": "#BearsLinkUp #soldadura #soldador #PuertoRico #taller #fabricacion #oficio",
+      "primer_comentario": "",
+      "qa": {
+        "clips": [
+          {
+            "ok": false,
+            "problemas": [
+              "The image does not show what was requested. The scene is not a small Puerto Rico fabrication shop.",
+              "The image does not show what was requested. The weld bead is on a bolt head, not a vertical steel joint on a test coupon."
+            ],
+            "sinQA": false
+          },
+          {
+            "ok": false,
+            "problemas": [
+              "Bare hands or bare forearms near hot metal or welding.",
+              "The image does not show what was requested."
+            ],
+            "sinQA": false
+          },
+          {
+            "ok": false,
+            "problemas": [
+              "A human face is visible while an arc, spark, weld glow or lit torch is visible, or while a torch/electrode holder is in the hands.",
+              "The image does not show what was requested."
+            ],
+            "sinQA": false
+          }
+        ]
+      },
+      "musica": 3,
+      "archivos": [
+        "07.mp4"
+      ],
+      "portada": "07-portada.jpg",
+      "revisar": true,
+      "listo": true
+    },
+    {
+      "id": "08",
+      "fecha": "2026-12-18T12:00:00-04:00",
+      "tipo": "imagen",
+      "idioma": "en",
+      "copy": "Shops slow down this time of year. Profiles don't have to.\n\nUpdate your process list, your positions, your availability — so when hiring picks back up, you're already visible.\n\nFree to sign up. Link in bio.",
+      "hashtags": "#BearsLinkUp #welder #welding #PuertoRico #skilledtrades #fabrication #jobs",
+      "primer_comentario": "",
+      "qa": {
+        "foto": {
+          "ok": false,
+          "nota": 6,
+          "problemas": [
+            "A human face is visible while an arc, spark, weld glow or lit torch is visible, or while a torch/electrode holder is in the hands.",
+            "The image does not show what was requested."
+          ],
+          "sinQA": false,
+          "url": "https://v3b.fal.media/files/b/0ab342a8/VUJtEKZVkdxJ0BSmUg1RT_8206b6a9b1c84aec984e64becf5c459f.jpg"
+        }
+      },
+      "archivos": [
+        "08.jpg"
+      ],
+      "revisar": true,
+      "listo": true
+    },
+    {
+      "id": "09",
+      "fecha": "2026-12-21T12:00:00-04:00",
+      "tipo": "carrusel",
+      "idioma": "es",
+      "copy": "Cada taller nuevo es contar otra vez lo mismo, esperando que te crean.\n\nEn Bears LinkUp el récord no depende de lo que recuerdes decir en la entrevista. Está en tu perfil, con fecha y proceso.\n\nCrea tu perfil. Gratis. Link en la bio.",
+      "hashtags": "#BearsLinkUp #soldadura #soldador #PuertoRico #taller #fabricacion #oficio",
+      "primer_comentario": "",
+      "qa": {
+        "foto": {
+          "ok": false,
+          "nota": 6,
+          "problemas": [
+            "The image does not show what was requested."
+          ],
+          "sinQA": false,
+          "url": "https://v3b.fal.media/files/b/0ab342b0/U0PfLHsZytN-KkU992AuI_92c45702d76b4d7c98f15ba325240eec.jpg"
+        }
+      },
+      "archivos": [
+        "09-1.jpg",
+        "09-2.jpg",
+        "09-3.jpg",
+        "09-4.jpg",
+        "09-5.jpg"
+      ],
+      "revisar": true,
+      "listo": true
+    },
+    {
+      "id": "10",
+      "fecha": "2026-12-23T19:00:00-04:00",
+      "tipo": "reel",
+      "idioma": "en",
+      "copy": "The jig holds the piece steady so nothing shifts mid-weld.\n\nYour profile holds your record the same way — process, position, shop time — so nothing gets lost between jobs.\n\nFree to sign up. Link in bio.",
+      "hashtags": "#BearsLinkUp #welding #welder #fabrication #skilledtrades #PuertoRico #weldlife",
+      "primer_comentario": "",
+      "qa": {
+        "clips": [
+          {
+            "ok": false,
+            "problemas": [
+              "A human face is visible while an arc, spark, weld glow or lit torch is visible, or while a torch/electrode holder is in the hands.",
+              "Clearly readable letters, words, numbers, logos or watermarks anywhere (tiny illegible marks are fine)."
+            ],
+            "sinQA": false
+          },
+          {
+            "ok": false,
+            "problemas": [
+              "The image does not show what was requested.",
+              "Bare hands or bare forearms near hot metal or welding."
+            ],
+            "sinQA": false
+          },
+          {
+            "ok": true,
+            "problemas": [],
+            "sinQA": false
+          }
+        ]
+      },
+      "musica": 6,
+      "archivos": [
+        "10.mp4"
+      ],
+      "portada": "10-portada.jpg",
+      "revisar": true,
+      "listo": true
+    },
+    {
+      "id": "11",
+      "fecha": "2026-12-25T12:00:00-04:00",
+      "tipo": "imagen",
+      "idioma": "es",
+      "copy": "El taller cierra por Navidad. Tu perfil no necesita que nadie lo abra.\n\nSigue mostrando tus procesos y tu disponibilidad mientras descansas.\n\nCrea tu perfil. Gratis. Link en la bio.",
+      "hashtags": "#BearsLinkUp #soldadura #soldador #PuertoRico #navidad #taller #oficio",
+      "primer_comentario": "",
+      "qa": {
+        "foto": {
+          "ok": false,
+          "nota": 7,
+          "problemas": [
+            "The image does not show what was requested.",
+            "A human face is visible while an arc, spark, weld glow or lit torch is visible, or while a torch/electrode holder is in the hands."
+          ],
+          "sinQA": false,
+          "url": "https://v3b.fal.media/files/b/0ab342fb/vWnE6VA1L8juUlOoyV0nP_3dde96de5a184075a4d952c56e1a74f6.jpg"
+        }
+      },
+      "archivos": [
+        "11.jpg"
+      ],
+      "revisar": true,
+      "listo": true
+    },
+    {
+      "id": "12",
+      "fecha": "2026-12-28T12:00:00-04:00",
+      "tipo": "carrusel",
+      "idioma": "en",
+      "copy": "Orders for January are already coming in. Finding the crew shouldn't start from zero.\n\nOn Bears LinkUp you search welders, fabricators and inspectors by process and position, before the rush hits.\n\nFree to sign up. Link in bio.",
+      "hashtags": "#BearsLinkUp #fabrication #hiring #welding #skilledtrades #PuertoRico #shoptalk",
+      "primer_comentario": "",
+      "qa": {
+        "foto": {
+          "ok": false,
+          "nota": 8,
+          "problemas": [
+            "Clearly readable letters, words, numbers, logos or watermarks anywhere (tiny illegible marks are fine)."
+          ],
+          "sinQA": false,
+          "url": "https://v3b.fal.media/files/b/0ab342fe/uWHoJF9JwM7xcRuGjBY2c_8701bfbfab864b8ab8499129680617e2.jpg"
+        }
+      },
+      "archivos": [
+        "12-1.jpg",
+        "12-2.jpg",
+        "12-3.jpg",
+        "12-4.jpg",
+        "12-5.jpg"
+      ],
+      "revisar": true,
+      "listo": true
+    },
+    {
+      "id": "13",
+      "fecha": "2026-12-30T19:00:00-04:00",
+      "tipo": "reel",
+      "idioma": "es",
+      "copy": "El año se cierra con órdenes pendientes y talleres que arrancan de nuevo en enero.\n\nEl que entra con perfil listo — procesos, posiciones, disponibilidad — es al que encuentran primero.\n\nCrea tu perfil antes de que cierre el año. Gratis. Link en la bio.",
+      "hashtags": "#BearsLinkUp #soldadura #soldador #PuertoRico #taller #fabricacion #añonuevo",
+      "primer_comentario": "",
+      "qa": {
+        "clips": [
+          {
+            "ok": false,
+            "problemas": [
+              "It looks like AI or a 3D render: plastic skin, over-glossy, fake cinematic grading, colored neon light.",
+              "The image does not show what was requested."
+            ],
+            "sinQA": false
+          },
+          {
+            "ok": true,
+            "problemas": [],
+            "sinQA": false
+          },
+          {
+            "ok": false,
+            "problemas": [
+              "The image does not show what was requested.",
+              "A human face is visible while an arc, spark, weld glow or lit torch is visible, or while a torch/electrode holder is in the hands."
+            ],
+            "sinQA": false
+          }
+        ]
+      },
+      "musica": 9,
+      "archivos": [
+        "13.mp4"
+      ],
+      "portada": "13-portada.jpg",
+      "revisar": true,
+      "listo": true
+    }
+  ],
+  "base": "https://raw.githubusercontent.com/BearsLinkUp/bearslinkup-social/main/mes/2026-12/",
+  "estado": "completo",
+  "actualizado": "2026-11-20T19:34:00.380Z"
+}
