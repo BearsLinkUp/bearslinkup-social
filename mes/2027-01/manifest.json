@@ -1,0 +1,413 @@
+{
+  "mes": "2027-01",
+  "piezas": [
+    {
+      "id": "01",
+      "fecha": "2027-01-01T12:00:00-04:00",
+      "tipo": "imagen",
+      "idioma": "en",
+      "copy": "Enero no te borra nada... wait, English only below.\n\nJanuary doesn't wipe your record. Every process you ran last year, every position, every shop — it's still there.\n\nStart the year with your profile up to date. Free to sign up. Link in bio.",
+      "hashtags": "#BearsLinkUp #welding #welder #PuertoRico #newyear #skilledtrades #fabrication",
+      "primer_comentario": "",
+      "qa": {
+        "foto": {
+          "ok": true,
+          "nota": 5,
+          "problemas": [
+            "QA no disponible"
+          ],
+          "sinQA": true,
+          "url": "https://v3b.fal.media/files/b/0ab7323b/2jkQFP6roeavvbz1XHH7V_76c8aecf1a1a484281bf6d75d2f0bee7.jpg"
+        }
+      },
+      "archivos": [
+        "01.jpg"
+      ],
+      "revisar": false,
+      "listo": true
+    },
+    {
+      "id": "02",
+      "fecha": "2027-01-04T12:00:00-04:00",
+      "tipo": "carrusel",
+      "idioma": "es",
+      "copy": "Las órdenes de diciembre no esperan a que encuentres gente en enero.\n\nEn Bears LinkUp buscas por proceso, posición y certificación, y ves el perfil completo antes de hacer una sola llamada.\n\nNo publicas un clasificado a ciegas. Filtras primero, llamas después.\n\nCrea tu cuenta. Gratis. Link en la bio.",
+      "hashtags": "#BearsLinkUp #taller #fabricacion #soldadura #PuertoRico #enero #oficio",
+      "primer_comentario": "",
+      "qa": {
+        "foto": {
+          "ok": true,
+          "nota": 5,
+          "problemas": [
+            "QA no disponible"
+          ],
+          "sinQA": true,
+          "url": "https://v3b.fal.media/files/b/0ab7323e/VmZxhqGZOfbho89iEU9ux_2039506be92f472b8311c526f6a061bf.jpg"
+        }
+      },
+      "archivos": [
+        "02-1.jpg",
+        "02-2.jpg",
+        "02-3.jpg",
+        "02-4.jpg",
+        "02-5.jpg"
+      ],
+      "revisar": false,
+      "listo": true
+    },
+    {
+      "id": "03",
+      "fecha": "2027-01-06T19:00:00-04:00",
+      "tipo": "reel",
+      "idioma": "en",
+      "copy": "December ran the overtime. January resets the floor.\n\nOn Bears LinkUp you search by process, position and certification before you make a single call.\n\nFree to sign up. Link in bio.",
+      "hashtags": "#BearsLinkUp #fabrication #welding #shopfloor #skilledtrades #PuertoRico #weldlife",
+      "primer_comentario": "",
+      "qa": {
+        "clips": [
+          {
+            "ok": true,
+            "problemas": [
+              "QA no disponible"
+            ],
+            "sinQA": true
+          },
+          {
+            "ok": true,
+            "problemas": [
+              "QA no disponible"
+            ],
+            "sinQA": true
+          },
+          {
+            "ok": true,
+            "problemas": [
+              "QA no disponible"
+            ],
+            "sinQA": true
+          }
+        ]
+      },
+      "musica": 7,
+      "archivos": [
+        "03.mp4"
+      ],
+      "portada": "03-portada.jpg",
+      "revisar": false,
+      "listo": true
+    },
+    {
+      "id": "04",
+      "fecha": "2027-01-08T12:00:00-04:00",
+      "tipo": "imagen",
+      "idioma": "es",
+      "copy": "Tus certificaciones no se renuevan solas. Y nadie las ve si están guardadas en una carpeta.\n\nEn Bears LinkUp tu perfil muestra qué inspeccionas, dónde y con qué código. Lo ve quien te necesita antes de buscarte por otro lado.\n\nCrea tu perfil. Gratis. Link en la bio.",
+      "hashtags": "#BearsLinkUp #inspector #soldadura #PuertoRico #CWI #fabricacion #oficio",
+      "primer_comentario": "",
+      "qa": {
+        "foto": {
+          "ok": true,
+          "nota": 5,
+          "problemas": [
+            "QA no disponible"
+          ],
+          "sinQA": true,
+          "url": "https://v3b.fal.media/files/b/0ab73271/KvDrS0uMYfdl2JjtaMB6a_6f81a1e5a8424561931ea442e90d8e36.jpg"
+        }
+      },
+      "archivos": [
+        "04.jpg"
+      ],
+      "revisar": false,
+      "listo": true
+    },
+    {
+      "id": "05",
+      "fecha": "2027-01-11T12:00:00-04:00",
+      "tipo": "carrusel",
+      "idioma": "en",
+      "copy": "January orders don't wait for you to rebuild your list from scratch.\n\nOn Bears LinkUp you search verified profiles by process, position and certification across every trade you staff.\n\nYou post the order. The right people show up.\n\nCreate your account. Free. Link in bio.",
+      "hashtags": "#BearsLinkUp #staffing #welding #fabrication #skilledtrades #PuertoRico #hiring",
+      "primer_comentario": "",
+      "qa": {
+        "foto": {
+          "ok": true,
+          "nota": 5,
+          "problemas": [
+            "QA no disponible"
+          ],
+          "sinQA": true,
+          "url": "https://v3b.fal.media/files/b/0ab73275/2fPFnkh_oD3CSddXsWASU_bee4780d740c4026bac5ac1903642835.jpg"
+        }
+      },
+      "archivos": [
+        "05-1.jpg",
+        "05-2.jpg",
+        "05-3.jpg",
+        "05-4.jpg",
+        "05-5.jpg"
+      ],
+      "revisar": false,
+      "listo": true
+    },
+    {
+      "id": "06",
+      "fecha": "2027-01-13T19:00:00-04:00",
+      "tipo": "reel",
+      "idioma": "es",
+      "copy": "Pase raíz, pase de relleno, pase de presentación.\n\nCada uno se queda en el cordón, pero nadie más lo ve a menos que lo subas.\n\nEn Bears LinkUp tu perfil guarda procesos, posiciones y certificaciones en un solo lugar.\n\nCrea tu perfil. Gratis. Link en la bio.",
+      "hashtags": "#BearsLinkUp #soldadura #soldador #stick #PuertoRico #oficio #fabricacion",
+      "primer_comentario": "",
+      "qa": {
+        "clips": [
+          {
+            "ok": true,
+            "problemas": [
+              "QA no disponible"
+            ],
+            "sinQA": true
+          },
+          {
+            "ok": true,
+            "problemas": [
+              "QA no disponible"
+            ],
+            "sinQA": true
+          },
+          {
+            "ok": true,
+            "problemas": [
+              "QA no disponible"
+            ],
+            "sinQA": true
+          }
+        ]
+      },
+      "musica": 1,
+      "archivos": [
+        "06.mp4"
+      ],
+      "portada": "06-portada.jpg",
+      "revisar": false,
+      "listo": true
+    },
+    {
+      "id": "07",
+      "fecha": "2027-01-15T12:00:00-04:00",
+      "tipo": "imagen",
+      "idioma": "en",
+      "copy": "The material's here. The order's signed. The bench is still empty.\n\nOn Bears LinkUp you search welders by process and position before the deadline gets closer.\n\nFree to sign up. Link in bio.",
+      "hashtags": "#BearsLinkUp #fabrication #welding #shopfloor #PuertoRico #skilledtrades #hiring",
+      "primer_comentario": "",
+      "qa": {
+        "foto": {
+          "ok": true,
+          "nota": 5,
+          "problemas": [
+            "QA no disponible"
+          ],
+          "sinQA": true,
+          "url": "https://v3b.fal.media/files/b/0ab732a9/8rRQoxnNHVeT6rkOm6c6N_a1d7ec601a2a4a10bdcd854378228ea4.jpg"
+        }
+      },
+      "archivos": [
+        "07.jpg"
+      ],
+      "revisar": false,
+      "listo": true
+    },
+    {
+      "id": "08",
+      "fecha": "2027-01-18T12:00:00-04:00",
+      "tipo": "carrusel",
+      "idioma": "es",
+      "copy": "El cliente no pregunta cuánta gente conoces. Pregunta si tienes al que corre 6G.\n\nEn Bears LinkUp filtras por proceso, posición y ubicación antes de hacer una sola llamada.\n\nCrea tu cuenta. Gratis. Link en la bio.",
+      "hashtags": "#BearsLinkUp #staffing #soldadura #fabricacion #PuertoRico #empleo #oficio",
+      "primer_comentario": "",
+      "qa": {
+        "foto": {
+          "ok": true,
+          "nota": 5,
+          "problemas": [
+            "QA no disponible"
+          ],
+          "sinQA": true,
+          "url": "https://v3b.fal.media/files/b/0ab732ad/aKHb-B_WLyTK-lYwf4T5i_cf2f5879ea774da2b0f31c8f515bb3ec.jpg"
+        }
+      },
+      "archivos": [
+        "08-1.jpg",
+        "08-2.jpg",
+        "08-3.jpg",
+        "08-4.jpg",
+        "08-5.jpg"
+      ],
+      "revisar": false,
+      "listo": true
+    },
+    {
+      "id": "09",
+      "fecha": "2027-01-20T19:00:00-04:00",
+      "tipo": "reel",
+      "idioma": "en",
+      "copy": "You already carry the gauge, the code book, the clipboard.\n\nWhat you don't carry is a place that shows your certifications before someone has to ask twice.\n\nBears LinkUp puts your profile where the hiring happens.\n\nFree to sign up. Link in bio.",
+      "hashtags": "#BearsLinkUp #inspector #welding #CWI #PuertoRico #qualitycontrol #fabrication",
+      "primer_comentario": "",
+      "qa": {
+        "clips": [
+          {
+            "ok": true,
+            "problemas": [
+              "QA no disponible"
+            ],
+            "sinQA": true
+          },
+          {
+            "ok": true,
+            "problemas": [
+              "QA no disponible"
+            ],
+            "sinQA": true
+          },
+          {
+            "ok": true,
+            "problemas": [
+              "QA no disponible"
+            ],
+            "sinQA": true
+          }
+        ]
+      },
+      "musica": 4,
+      "archivos": [
+        "09.mp4"
+      ],
+      "portada": "09-portada.jpg",
+      "revisar": false,
+      "listo": true
+    },
+    {
+      "id": "10",
+      "fecha": "2027-01-22T12:00:00-04:00",
+      "tipo": "imagen",
+      "idioma": "es",
+      "copy": "Preguntan qué procesos corres y en qué posiciones. Los años los dice el trabajo, no la conversación.\n\nEn Bears LinkUp eso va en tu perfil, no en lo que alcances a contar en una llamada.\n\nCrea tu perfil. Gratis. Link en la bio.",
+      "hashtags": "#BearsLinkUp #soldador #soldadura #PuertoRico #oficio #taller #fabricacion",
+      "primer_comentario": "",
+      "qa": {
+        "foto": {
+          "ok": true,
+          "nota": 5,
+          "problemas": [
+            "QA no disponible"
+          ],
+          "sinQA": true,
+          "url": "https://v3b.fal.media/files/b/0ab732e1/9C7OV1nn8o8SypJCbEKyu_713dfb3ee60c4daea06fe5d47dfbb9d7.jpg"
+        }
+      },
+      "archivos": [
+        "10.jpg"
+      ],
+      "revisar": false,
+      "listo": true
+    },
+    {
+      "id": "11",
+      "fecha": "2027-01-25T12:00:00-04:00",
+      "tipo": "carrusel",
+      "idioma": "en",
+      "copy": "A welder looking for work and a shop looking for hands aren't searching different boards.\n\nThey're on the same one, filtering by the same thing: process, position, location.\n\nCreate your profile. Free. Link in bio.",
+      "hashtags": "#BearsLinkUp #welding #fabrication #staffing #PuertoRico #skilledtrades #hiring",
+      "primer_comentario": "",
+      "qa": {
+        "foto": {
+          "ok": true,
+          "nota": 5,
+          "problemas": [
+            "QA no disponible"
+          ],
+          "sinQA": true,
+          "url": "https://v3b.fal.media/files/b/0ab732e5/y3HLugMq7-OHD0WJweA9e_0164f7301bda492a8abcb5e7d09fcc13.jpg"
+        }
+      },
+      "archivos": [
+        "11-1.jpg",
+        "11-2.jpg",
+        "11-3.jpg",
+        "11-4.jpg",
+        "11-5.jpg"
+      ],
+      "revisar": false,
+      "listo": true
+    },
+    {
+      "id": "12",
+      "fecha": "2027-01-27T19:00:00-04:00",
+      "tipo": "reel",
+      "idioma": "es",
+      "copy": "La chaqueta no se queda en diciembre. El cordón tampoco se hace solo en enero.\n\nLo que sí cambia es si alguien ve lo que ya sabes hacer antes de llamarte.\n\nCrea tu perfil. Gratis. Link en la bio.",
+      "hashtags": "#BearsLinkUp #soldadura #soldador #MIG #PuertoRico #taller #oficio",
+      "primer_comentario": "",
+      "qa": {
+        "clips": [
+          {
+            "ok": true,
+            "problemas": [
+              "QA no disponible"
+            ],
+            "sinQA": true
+          },
+          {
+            "ok": true,
+            "problemas": [
+              "QA no disponible"
+            ],
+            "sinQA": true
+          },
+          {
+            "ok": true,
+            "problemas": [
+              "QA no disponible"
+            ],
+            "sinQA": true
+          }
+        ]
+      },
+      "musica": 7,
+      "archivos": [
+        "12.mp4"
+      ],
+      "portada": "12-portada.jpg",
+      "revisar": false,
+      "listo": true
+    },
+    {
+      "id": "13",
+      "fecha": "2027-01-29T12:00:00-04:00",
+      "tipo": "imagen",
+      "idioma": "en",
+      "copy": "The shop down the street remembers who finished the job right. But that memory doesn't travel past the block.\n\nOn Bears LinkUp your process, your positions, your finished work travel with your profile.\n\nFree to sign up. Link in bio.",
+      "hashtags": "#BearsLinkUp #welding #fabrication #PuertoRico #skilledtrades #shopfloor #weldlife",
+      "primer_comentario": "",
+      "qa": {
+        "foto": {
+          "ok": true,
+          "nota": 5,
+          "problemas": [
+            "QA no disponible"
+          ],
+          "sinQA": true,
+          "url": "https://v3b.fal.media/files/b/0ab73323/QVpGQhviT79s6x7H0vPgn_980b0d8b6a0f4762bf4e43450df5b0fb.jpg"
+        }
+      },
+      "archivos": [
+        "13.jpg"
+      ],
+      "revisar": false,
+      "listo": true
+    }
+  ],
+  "base": "https://raw.githubusercontent.com/BearsLinkUp/bearslinkup-social/main/mes/2027-01/",
+  "estado": "completo",
+  "actualizado": "2026-12-20T16:17:04.689Z"
+}

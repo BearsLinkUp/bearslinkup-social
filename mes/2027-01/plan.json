@@ -1,0 +1,296 @@
+{
+  "piezas": [
+    {
+      "fecha": "2027-01-01T12:00:00-04:00",
+      "tipo": "imagen",
+      "idioma": "en",
+      "titular": "New year. <em>Same profile.</em>",
+      "foto": "A welder standing at the open bay door of a small Puerto Rico fabrication shop at early morning, looking out at the street, helmet pushed up on the head, no torch, leather jacket on, cold light.",
+      "copy": "Enero no te borra nada... wait, English only below.\n\nJanuary doesn't wipe your record. Every process you ran last year, every position, every shop — it's still there.\n\nStart the year with your profile up to date. Free to sign up. Link in bio.",
+      "hashtags": "#BearsLinkUp #welding #welder #PuertoRico #newyear #skilledtrades #fabrication",
+      "linea": "Welders · Free to sign up",
+      "id": "01"
+    },
+    {
+      "fecha": "2027-01-04T12:00:00-04:00",
+      "tipo": "carrusel",
+      "idioma": "es",
+      "titular": "El taller <em>no cierra</em> en enero.",
+      "foto": "A small Puerto Rico fabrication shop owner standing among steel stock and jigs, checking a clipboard, early morning light through the bay door, no welding happening.",
+      "slides": [
+        {
+          "texto": "Diciembre se llenó de órdenes atrasadas."
+        },
+        {
+          "texto": "Enero llega y <em>necesitas manos</em> ya mismo."
+        },
+        {
+          "lista": [
+            "Procesos",
+            "Disponibilidad",
+            "Certificaciones"
+          ],
+          "texto": "Filtrados antes de llamar a nadie."
+        },
+        {
+          "cierre": "Crea tu cuenta. <em>Gratis.</em>"
+        }
+      ],
+      "copy": "Las órdenes de diciembre no esperan a que encuentres gente en enero.\n\nEn Bears LinkUp buscas por proceso, posición y certificación, y ves el perfil completo antes de hacer una sola llamada.\n\nNo publicas un clasificado a ciegas. Filtras primero, llamas después.\n\nCrea tu cuenta. Gratis. Link en la bio.",
+      "hashtags": "#BearsLinkUp #taller #fabricacion #soldadura #PuertoRico #enero #oficio",
+      "linea": "Talleres y fabricadores · Crea tu cuenta gratis",
+      "linea_cierre": "bearslinkup.com · Link en la bio",
+      "id": "02"
+    },
+    {
+      "fecha": "2027-01-06T19:00:00-04:00",
+      "tipo": "reel",
+      "idioma": "en",
+      "titular": "The jig gets <em>reset.</em> So does the crew.",
+      "clips": [
+        {
+          "escena": "Medium shot of a welder in a small Puerto Rico fabrication shop MIG welding a steel bracket clamped in a jig on a workbench. Welding helmet DOWN, face not visible, leather jacket, leather gloves. Real MIG gun with visible cable running to a wire-feed welder out of frame, bright white-blue arc, light spatter, dark background.",
+          "movimiento": "Realistic documentary footage continuing this exact photo. The gun travels steadily along the bracket seam, arc flickers naturally, small sparks fall. Static camera with slow push-in. Ambient MIG crackle.",
+          "sub": "The jig resets."
+        },
+        {
+          "escena": "Close-up of gloved hands unclamping a finished welded steel bracket from a workbench jig, no torch, no arc, no glow, cooled metal with light heat discoloration, shop tools blurred in background.",
+          "movimiento": "Realistic documentary footage continuing this exact photo. Hands release two clamps slowly and lift the bracket off the jig. Camera static with slight handheld sway. Quiet shop ambience.",
+          "sub": "So does the crew."
+        },
+        {
+          "escena": "A small shop office desk with a laptop showing a blurred, illegible job board interface, a steel ruler and a pencil beside it, morning light from a window.",
+          "movimiento": "Realistic documentary footage continuing this exact photo. Slow static push-in on the laptop screen, no text ever becomes readable. Nothing else moves.",
+          "sub": ""
+        }
+      ],
+      "cierre": "Build the crew. <em>Free.</em>",
+      "copy": "December ran the overtime. January resets the floor.\n\nOn Bears LinkUp you search by process, position and certification before you make a single call.\n\nFree to sign up. Link in bio.",
+      "hashtags": "#BearsLinkUp #fabrication #welding #shopfloor #skilledtrades #PuertoRico #weldlife",
+      "linea": "Shops & fabricators · Free to sign up",
+      "id": "03"
+    },
+    {
+      "fecha": "2027-01-08T12:00:00-04:00",
+      "tipo": "imagen",
+      "idioma": "es",
+      "titular": "El inspector <em>también</em> empieza el año.",
+      "foto": "A welding inspector in a Puerto Rico fabrication yard holding a clipboard and a weld gauge, standing beside a stack of steel pipe, no welding happening, overcast morning light.",
+      "copy": "Tus certificaciones no se renuevan solas. Y nadie las ve si están guardadas en una carpeta.\n\nEn Bears LinkUp tu perfil muestra qué inspeccionas, dónde y con qué código. Lo ve quien te necesita antes de buscarte por otro lado.\n\nCrea tu perfil. Gratis. Link en la bio.",
+      "hashtags": "#BearsLinkUp #inspector #soldadura #PuertoRico #CWI #fabricacion #oficio",
+      "linea": "Inspectores · Crea tu perfil gratis",
+      "id": "04"
+    },
+    {
+      "fecha": "2027-01-11T12:00:00-04:00",
+      "tipo": "carrusel",
+      "idioma": "en",
+      "titular": "Four roles. <em>One January.</em>",
+      "foto": "A welding staffing coordinator in a small office reviewing a tablet with a blurred list, coffee cup beside it, window light, no screens readable.",
+      "slides": [
+        {
+          "texto": "Clients need crews fast after the holidays."
+        },
+        {
+          "texto": "You're still <em>cold calling</em> the same five numbers."
+        },
+        {
+          "lista": [
+            "Welders",
+            "Inspectors",
+            "Fabricators"
+          ],
+          "texto": "All searchable in one place."
+        },
+        {
+          "cierre": "Create your account. <em>Free.</em>"
+        }
+      ],
+      "copy": "January orders don't wait for you to rebuild your list from scratch.\n\nOn Bears LinkUp you search verified profiles by process, position and certification across every trade you staff.\n\nYou post the order. The right people show up.\n\nCreate your account. Free. Link in bio.",
+      "hashtags": "#BearsLinkUp #staffing #welding #fabrication #skilledtrades #PuertoRico #hiring",
+      "linea": "Staffing agencies · Create your account free",
+      "linea_cierre": "bearslinkup.com · Link in bio",
+      "id": "05"
+    },
+    {
+      "fecha": "2027-01-13T19:00:00-04:00",
+      "tipo": "reel",
+      "idioma": "es",
+      "titular": "Cada pase tiene <em>su historial.</em>",
+      "clips": [
+        {
+          "escena": "Plano medio de un soldador en un taller pequeño en Puerto Rico haciendo soldadura Stick en una placa vertical sujeta con prensas. Careta ABAJO, cara no visible, chaqueta de cuero, guantes de cuero. Electrodo real con portaelectrodo, arco brillante, chispas moderadas, fondo oscuro de taller.",
+          "movimiento": "Video documental realista continuando esta foto exacta. El electrodo se mueve en zigzag lento y constante sobre la placa, el arco chisporrotea de forma natural. Cámara estática con acercamiento lento. Sonido ambiente del arco.",
+          "sub": "Cada pase cuenta."
+        },
+        {
+          "escena": "Primer plano de una soldadura vertical terminada en una placa de acero, aún con tono de calor, sin antorcha ni arco ni brillo en cuadro, una mano enguantada señalando el cordón sin tocarlo, luz lateral suave del taller.",
+          "movimiento": "Video documental realista continuando esta foto exacta. Acercamiento de cámara muy lento, el dedo enguantado recorre el cordón una sola vez. Nada más se mueve. Ambiente de taller tranquilo.",
+          "sub": "Tiene su historial."
+        },
+        {
+          "escena": "A dibujar: un celular mostrando la pantalla real de registro de la app Bears LinkUp, sostenido por una mano con guante de trabajo parcialmente visible, fondo de taller borroso.",
+          "movimiento": "",
+          "sub": "Lo ves en tu perfil."
+        }
+      ],
+      "cierre": "Sube tu perfil. <em>Gratis.</em>",
+      "copy": "Pase raíz, pase de relleno, pase de presentación.\n\nCada uno se queda en el cordón, pero nadie más lo ve a menos que lo subas.\n\nEn Bears LinkUp tu perfil guarda procesos, posiciones y certificaciones en un solo lugar.\n\nCrea tu perfil. Gratis. Link en la bio.",
+      "hashtags": "#BearsLinkUp #soldadura #soldador #stick #PuertoRico #oficio #fabricacion",
+      "linea": "Soldadores · Crea tu perfil gratis",
+      "id": "06"
+    },
+    {
+      "fecha": "2027-01-15T12:00:00-04:00",
+      "tipo": "imagen",
+      "idioma": "en",
+      "titular": "The order came in. <em>The crew didn't.</em>",
+      "foto": "A fabrication shop owner standing beside an empty workbench with unused steel stock, looking at a wall calendar, morning light, no welding happening.",
+      "copy": "The material's here. The order's signed. The bench is still empty.\n\nOn Bears LinkUp you search welders by process and position before the deadline gets closer.\n\nFree to sign up. Link in bio.",
+      "hashtags": "#BearsLinkUp #fabrication #welding #shopfloor #PuertoRico #skilledtrades #hiring",
+      "linea": "Shops & fabricators · Free to sign up",
+      "id": "07"
+    },
+    {
+      "fecha": "2027-01-18T12:00:00-04:00",
+      "tipo": "carrusel",
+      "idioma": "es",
+      "titular": "El staffing <em>no adivina.</em> Filtra.",
+      "foto": "A staffing coordinator at a small desk reviewing a printed list beside a laptop with a blurred interface, phone nearby, office window light.",
+      "slides": [
+        {
+          "texto": "Un cliente pide un soldador 6G para el jueves."
+        },
+        {
+          "texto": "Tu lista de contactos tiene <em>meses</em> sin actualizar."
+        },
+        {
+          "lista": [
+            "Proceso",
+            "Posición",
+            "Ubicación"
+          ],
+          "texto": "Búscalos antes de marcar."
+        },
+        {
+          "cierre": "Crea tu cuenta. <em>Gratis.</em>"
+        }
+      ],
+      "copy": "El cliente no pregunta cuánta gente conoces. Pregunta si tienes al que corre 6G.\n\nEn Bears LinkUp filtras por proceso, posición y ubicación antes de hacer una sola llamada.\n\nCrea tu cuenta. Gratis. Link en la bio.",
+      "hashtags": "#BearsLinkUp #staffing #soldadura #fabricacion #PuertoRico #empleo #oficio",
+      "linea": "Staffing · Crea tu cuenta gratis",
+      "linea_cierre": "bearslinkup.com · Link en la bio",
+      "id": "08"
+    },
+    {
+      "fecha": "2027-01-20T19:00:00-04:00",
+      "tipo": "reel",
+      "idioma": "en",
+      "titular": "The gauge checks it. <em>Your profile shows it.</em>",
+      "clips": [
+        {
+          "escena": "Close-up of a welding inspector's gloved hands using a weld gauge on a finished steel pipe joint, no torch, no arc, no glow, overcast yard light, clipboard resting nearby out of focus.",
+          "movimiento": "Realistic documentary footage continuing this exact photo. The gauge slides slowly along the weld bead, hand steady. Camera static with slow push-in. Quiet yard ambience, faint wind.",
+          "sub": "The gauge checks it."
+        },
+        {
+          "escena": "Medium shot of the same inspector writing on a clipboard beside the pipe joint, weld gauge resting on the steel, no readable text, overcast light.",
+          "movimiento": "Realistic documentary footage continuing this exact photo. Pen moves slowly across the page, inspector's head tilts slightly down. Camera static. Faint wind ambience.",
+          "sub": ""
+        },
+        {
+          "escena": "A dibujar: a smartphone displaying the real Bears LinkUp app sign-up screen, held by a hand with a work glove partially visible, blurred fabrication yard in the background.",
+          "movimiento": "",
+          "sub": "Your profile shows it."
+        }
+      ],
+      "cierre": "Create your profile. <em>Free.</em>",
+      "copy": "You already carry the gauge, the code book, the clipboard.\n\nWhat you don't carry is a place that shows your certifications before someone has to ask twice.\n\nBears LinkUp puts your profile where the hiring happens.\n\nFree to sign up. Link in bio.",
+      "hashtags": "#BearsLinkUp #inspector #welding #CWI #PuertoRico #qualitycontrol #fabrication",
+      "linea": "Inspectors · Free to sign up",
+      "id": "09"
+    },
+    {
+      "fecha": "2027-01-22T12:00:00-04:00",
+      "tipo": "imagen",
+      "idioma": "es",
+      "titular": "Nadie pregunta <em>cuántos años</em> llevas.",
+      "foto": "A welder sitting on a stool during a break in a small Puerto Rico fabrication shop, helmet resting on his knee, drinking water, leather jacket on, no torch visible.",
+      "copy": "Preguntan qué procesos corres y en qué posiciones. Los años los dice el trabajo, no la conversación.\n\nEn Bears LinkUp eso va en tu perfil, no en lo que alcances a contar en una llamada.\n\nCrea tu perfil. Gratis. Link en la bio.",
+      "hashtags": "#BearsLinkUp #soldador #soldadura #PuertoRico #oficio #taller #fabricacion",
+      "linea": "Soldadores · Crea tu perfil gratis",
+      "id": "10"
+    },
+    {
+      "fecha": "2027-01-25T12:00:00-04:00",
+      "tipo": "carrusel",
+      "idioma": "en",
+      "titular": "One profile. <em>Every role you fill.</em>",
+      "foto": "A fabrication shop interior with a stack of finished steel gates leaning against a wall, no people, morning light through a bay door.",
+      "slides": [
+        {
+          "texto": "Welders. Inspectors. Shops. Staffing."
+        },
+        {
+          "texto": "Each one <em>searching</em> for something different."
+        },
+        {
+          "lista": [
+            "Process",
+            "Position",
+            "Location"
+          ],
+          "texto": "Same filters, every role."
+        },
+        {
+          "cierre": "Create your profile. <em>Free.</em>"
+        }
+      ],
+      "copy": "A welder looking for work and a shop looking for hands aren't searching different boards.\n\nThey're on the same one, filtering by the same thing: process, position, location.\n\nCreate your profile. Free. Link in bio.",
+      "hashtags": "#BearsLinkUp #welding #fabrication #staffing #PuertoRico #skilledtrades #hiring",
+      "linea": "Todos los roles · Crea tu cuenta gratis",
+      "linea_cierre": "bearslinkup.com · Link in bio",
+      "id": "11"
+    },
+    {
+      "fecha": "2027-01-27T19:00:00-04:00",
+      "tipo": "reel",
+      "idioma": "es",
+      "titular": "La chaqueta <em>pesa igual</em> en enero.",
+      "clips": [
+        {
+          "escena": "Plano medio de un soldador en un taller pequeño en Puerto Rico haciendo soldadura MIG en un marco de acero tubular sujeto con prensas. Careta ABAJO, cara no visible, chaqueta de cuero gastada, guantes de cuero. Pistola MIG real con cable visible hacia la máquina fuera de cuadro, arco blanco-azulado, chispas ligeras.",
+          "movimiento": "Video documental realista continuando esta foto exacta. La pistola avanza despacio y constante sobre la junta, el arco parpadea de forma natural, caen chispas pequeñas. Cámara estática con acercamiento lento. Sonido ambiente del MIG.",
+          "sub": "Enero pesa igual."
+        },
+        {
+          "escena": "Primer plano de un cordón de soldadura recién terminado en un marco tubular, aún con tono de calor, sin antorcha ni arco ni brillo en cuadro, mano enguantada reposando al lado, luz de taller suave.",
+          "movimiento": "Video documental realista continuando esta foto exacta. Acercamiento de cámara muy lento, la mano no se mueve. Nada más cambia. Ambiente de taller tranquilo.",
+          "sub": ""
+        },
+        {
+          "escena": "A dibujar: un celular mostrando la pantalla real de registro de la app Bears LinkUp, sostenido por una mano con guante de trabajo parcialmente visible, fondo de taller borroso.",
+          "movimiento": "",
+          "sub": "Tu perfil también."
+        }
+      ],
+      "cierre": "Crea tu perfil. <em>Gratis.</em>",
+      "copy": "La chaqueta no se queda en diciembre. El cordón tampoco se hace solo en enero.\n\nLo que sí cambia es si alguien ve lo que ya sabes hacer antes de llamarte.\n\nCrea tu perfil. Gratis. Link en la bio.",
+      "hashtags": "#BearsLinkUp #soldadura #soldador #MIG #PuertoRico #taller #oficio",
+      "linea": "Soldadores · Crea tu perfil gratis",
+      "id": "12"
+    },
+    {
+      "fecha": "2027-01-29T12:00:00-04:00",
+      "tipo": "imagen",
+      "idioma": "en",
+      "titular": "The shop remembers <em>the work.</em> Now the profile does too.",
+      "foto": "A fabrication shop worker standing near a finished steel gate leaning against a wall outside the shop, morning light, no welding happening, hands in pockets.",
+      "copy": "The shop down the street remembers who finished the job right. But that memory doesn't travel past the block.\n\nOn Bears LinkUp your process, your positions, your finished work travel with your profile.\n\nFree to sign up. Link in bio.",
+      "hashtags": "#BearsLinkUp #welding #fabrication #PuertoRico #skilledtrades #shopfloor #weldlife",
+      "linea": "Welders · Free to sign up",
+      "id": "13"
+    }
+  ],
+  "mes": "2027-01"
+}
